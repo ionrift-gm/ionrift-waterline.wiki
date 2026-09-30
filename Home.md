@@ -1,6 +1,6 @@
 # Ionrift Waterline
 
-Animated water overlays and procedural border walls for Foundry VTT.
+Animated water shaders and fluid dynamics for Foundry VTT.
 
 > Full documentation lives on the **[Ionrift Wiki](https://github.com/ionrift-gm/ionrift-library/wiki)**.
 
@@ -9,12 +9,20 @@ Animated water overlays and procedural border walls for Foundry VTT.
 1. Install **[Ionrift Library](https://github.com/ionrift-gm/ionrift-library)** (required dependency).
 2. Install **Ionrift Waterline** via the Foundry module browser or manifest URL.
 3. Enable both modules in your world.
-4. Open the **Regions** palette in the left sidebar.
-5. Click the **Water FX** button in the dialog to start detecting water.
+4. Open the **Regions** palette on the canvas controls.
+5. Select the **Waterline** tool (`fas fa-water`) to open the Waterline Panel.
+
+## Features
+
+- **Fluid Archetypes**: Dedicated simulation models for Oceans, Coastlines, Rivers, Lakes, Ponds, and Puddles.
+- **Auto Estimation**: Automatically estimates archetypes and river channel flow headings from polygon geometry.
+- **Eyedropper Sampling**: Sample canvas map colors directly to match water tints to any cartography style.
+- **Token Wakes**: Dynamic wake ripples behind moving tokens with vertical elevation bounds and per-token suppression.
+- **Batch Sync**: Tune all matching waterbodies on the active scene in lockstep.
 
 ## Guides
 
-- [Setup and Usage](https://github.com/ionrift-gm/ionrift-library/wiki/8-Setup-Waterline) - Installation, detection, and FX configuration
+- [Setup: Waterline](https://github.com/ionrift-gm/ionrift-library/wiki/8-Setup-Waterline) - Complete guide to water tools, fluid archetypes, shader sliders, and token wakes.
 
 ## Support
 
